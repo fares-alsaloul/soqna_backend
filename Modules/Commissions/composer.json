@@ -1,0 +1,30 @@
+{
+    "name": "souqna/commissions",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Commissions\\": "app/",
+            "Modules\\Commissions\\Database\\Factories\\": "database/factories/",
+            "Modules\\Commissions\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Commissions\\Tests\\": "tests/"
+        }
+    }
+}

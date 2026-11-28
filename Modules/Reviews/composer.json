@@ -1,0 +1,30 @@
+{
+    "name": "souqna/reviews",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Reviews\\": "app/",
+            "Modules\\Reviews\\Database\\Factories\\": "database/factories/",
+            "Modules\\Reviews\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Reviews\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "name": "souqna/resellers",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Resellers\\": "app/",
+            "Modules\\Resellers\\Database\\Factories\\": "database/factories/",
+            "Modules\\Resellers\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Resellers\\Tests\\": "tests/"
+        }
+    }
+}

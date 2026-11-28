@@ -1,0 +1,30 @@
+{
+    "name": "souqna/assistant",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Assistant\\": "app/",
+            "Modules\\Assistant\\Database\\Factories\\": "database/factories/",
+            "Modules\\Assistant\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Assistant\\Tests\\": "tests/"
+        }
+    }
+}

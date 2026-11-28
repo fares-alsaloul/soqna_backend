@@ -1,0 +1,30 @@
+{
+    "name": "souqna/specialrequests",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\SpecialRequests\\": "app/",
+            "Modules\\SpecialRequests\\Database\\Factories\\": "database/factories/",
+            "Modules\\SpecialRequests\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\SpecialRequests\\Tests\\": "tests/"
+        }
+    }
+}

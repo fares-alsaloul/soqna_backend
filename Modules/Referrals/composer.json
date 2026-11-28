@@ -1,0 +1,30 @@
+{
+    "name": "souqna/referrals",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Referrals\\": "app/",
+            "Modules\\Referrals\\Database\\Factories\\": "database/factories/",
+            "Modules\\Referrals\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Referrals\\Tests\\": "tests/"
+        }
+    }
+}

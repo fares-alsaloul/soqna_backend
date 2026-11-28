@@ -1,0 +1,11 @@
+{
+    "name": "SpecialRequests",
+    "alias": "specialrequests",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\SpecialRequests\\Providers\\SpecialRequestsServiceProvider"
+    ],
+    "files": []
+}

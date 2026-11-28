@@ -1,0 +1,11 @@
+{
+    "name": "Promotions",
+    "alias": "promotions",
+    "description": "Promotional pop-up ads for the app and the web store (D-162).",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Promotions\\Providers\\PromotionsServiceProvider"
+    ],
+    "files": []
+}

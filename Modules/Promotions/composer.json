@@ -1,0 +1,28 @@
+{
+    "name": "souqna/promotions",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Promotions\\": "app/",
+            "Modules\\Promotions\\Database\\Factories\\": "database/factories/",
+            "Modules\\Promotions\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Promotions\\Tests\\": "tests/"
+        }
+    }
+}

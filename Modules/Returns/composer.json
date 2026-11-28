@@ -1,0 +1,30 @@
+{
+    "name": "souqna/returns",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Returns\\": "app/",
+            "Modules\\Returns\\Database\\Factories\\": "database/factories/",
+            "Modules\\Returns\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Returns\\Tests\\": "tests/"
+        }
+    }
+}

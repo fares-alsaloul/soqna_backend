@@ -1,0 +1,30 @@
+{
+    "name": "souqna/files",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Files\\": "app/",
+            "Modules\\Files\\Database\\Factories\\": "database/factories/",
+            "Modules\\Files\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Files\\Tests\\": "tests/"
+        }
+    }
+}

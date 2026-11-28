@@ -1,0 +1,30 @@
+{
+    "name": "souqna/cart",
+    "description": "",
+    "authors": [
+        {
+            "name": "Souqna",
+            "email": ""
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Cart\\": "app/",
+            "Modules\\Cart\\Database\\Factories\\": "database/factories/",
+            "Modules\\Cart\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Cart\\Tests\\": "tests/"
+        }
+    }
+}

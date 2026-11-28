@@ -1,0 +1,42 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    # Starting level for P06. Raise it gradually as modules grow; never lower it.
+    level: 6
+    paths:
+        - app/
+        - Modules/
+        - bootstrap/app.php
+        - config/
+        - routes/
+    excludePaths:
+        - Modules/*/tests/*
+    # Read the casts() method, so enum and date casts give the right property types.
+    parseModelCastsMethod: true
+    # Model properties are read from the migrations: Laravel's and every module's.
+    databaseMigrationsPath:
+        - database/migrations
+        - Modules/Assistant/database/migrations
+        - Modules/Audit/database/migrations
+        - Modules/Auth/database/migrations
+        - Modules/Cart/database/migrations
+        - Modules/Catalog/database/migrations
+        - Modules/Commissions/database/migrations
+        - Modules/Currency/database/migrations
+        - Modules/Files/database/migrations
+        - Modules/Inventory/database/migrations
+        - Modules/Notifications/database/migrations
+        - Modules/Orders/database/migrations
+        - Modules/Payments/database/migrations
+        - Modules/Payouts/database/migrations
+        - Modules/Reels/database/migrations
+        - Modules/Referrals/database/migrations
+        - Modules/Resellers/database/migrations
+        - Modules/Returns/database/migrations
+        - Modules/Reviews/database/migrations
+        - Modules/Settings/database/migrations
+        - Modules/Shipping/database/migrations
+        - Modules/SpecialRequests/database/migrations
+        - Modules/Users/database/migrations
+        - Modules/Wallet/database/migrations
